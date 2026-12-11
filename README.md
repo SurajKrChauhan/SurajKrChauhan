@@ -1,16 +1,73 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**SurajKrChauhan/SurajKrChauhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:312e81,100:0f766e&height=190&section=header&text=Suraj%20Kr.%20Chauhan&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Building%20ideas%20into%20real%20projects&descAlignY=60&descSize=16" width="100%" alt="Suraj Kr. Chauhan — GitHub profile banner"/>
 
-Here are some ideas to get you started:
+### Hi, I'm Suraj 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Aspiring developer · Independent learner · Project builder**
+
+I enjoy turning ideas into useful digital projects and improving them one step at a time.
+
+[![GitHub](https://img.shields.io/badge/GitHub-SurajKrChauhan-181717?style=for-the-badge&logo=github)](https://github.com/SurajKrChauhan)
+[![The Mock Test](https://img.shields.io/badge/Project-The%20Mock%20Test-2563eb?style=for-the-badge&logo=googleclassroom&logoColor=white)](https://surajkrchauhan.github.io/biology-quiz/)
+
+</div>
+
+---
+
+## 🚀 What I'm building
+
+### The Mock Test
+A browser-based exam practice platform designed around subject-wise and chapter-wise learning.
+
+- Timed objective-question tests
+- Numbered question navigation
+- Instant answer feedback and explanations
+- Score summaries with correct, incorrect and skipped answers
+- A reusable structure for adding more tests
+
+**[🌐 Visit the live website](https://surajkrchauhan.github.io/biology-quiz/)** · **[📂 Explore the source code](https://github.com/SurajKrChauhan/biology-quiz)**
+
+---
+
+## 🧰 Tools & technologies
+
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222)
+![JSON](https://img.shields.io/badge/JSON-292929?style=for-the-badge&logo=json&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
+
+</div>
+
+## 📊 GitHub at a glance
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=SurajKrChauhan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SurajKrChauhan&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=SurajKrChauhan&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+
+</div>
+
+---
+
+## 🎯 My approach
+
+- Learn by building practical projects.
+- Keep improving usability, design and reliability.
+- Make projects accessible and useful.
+- Grow consistently, one commit at a time.
+
+<div align="center">
+
+### Thanks for stopping by! ✨
+
+*Still learning. Still building. Always improving.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,55:312e81,100:111827&height=100&section=footer" width="100%" alt="Decorative footer"/>
+
+</div>
