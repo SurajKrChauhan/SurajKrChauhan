@@ -17,19 +17,6 @@ I enjoy turning ideas into useful digital projects and improving them one step a
 
 ## 🚀 What I'm building
 
-### The Mock Test
-A browser-based exam practice platform designed around subject-wise and chapter-wise learning.
-
-- Timed objective-question tests
-- Numbered question navigation
-- Instant answer feedback and explanations
-- Score summaries with correct, incorrect and skipped answers
-- A reusable structure for adding more tests
-
-**[🌐 Visit the live website](https://surajkrchauhan.github.io/biology-quiz/)** · **[📂 Explore the source code](https://github.com/SurajKrChauhan/biology-quiz)**
-
----
-
 ### OZ Centre — Command Center
 A personal productivity workspace for managing projects and tasks, with a premium dashboard and visual progress analytics.
 
@@ -50,6 +37,19 @@ A clean personal finance dashboard for tracking income and expenses and understa
 - Spending breakdown and visual charts
 
 **[🌐 Visit Expense Tracker](https://suraj-expense-tracker.vercel.app/)**
+
+---
+
+### The Mock Test
+A browser-based exam practice platform designed around subject-wise and chapter-wise learning.
+
+- Timed objective-question tests
+- Numbered question navigation
+- Instant answer feedback and explanations
+- Score summaries with correct, incorrect and skipped answers
+- A reusable structure for adding more tests
+
+**[🌐 Visit the live website](https://surajkrchauhan.github.io/biology-quiz/)** · **[📂 Explore the source code](https://github.com/SurajKrChauhan/biology-quiz)**
 
 ---
 
