@@ -95,25 +95,23 @@ A browser-based practice platform designed for subject-wise and chapter-wise lea
 ## 🧰 Tools & technologies
 
 <div align="center">
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222)
-![JSON](https://img.shields.io/badge/JSON-292929?style=for-the-badge&logo=json&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/JSON-292929?style=for-the-badge&logo=json&logoColor=white" alt="JSON"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
 </div>
+
+---
 
 ## 📈 GitHub activity
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SurajKrChauhan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub profile statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SurajKrChauhan&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages"/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=SurajKrChauhan&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
+  <img src="https://github-readme-stats.vercel.app/api?username=SurajKrChauhan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub profile statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SurajKrChauhan&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used programming languages"/>
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=SurajKrChauhan&theme=tokyonight&hide_border=true" width="75%" alt="GitHub contribution streak"/>
 </div>
 
 ---
