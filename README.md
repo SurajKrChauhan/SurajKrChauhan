@@ -78,19 +78,35 @@ A browser-based exam practice platform designed around subject-wise and chapter-
 
 ---
 
-## 🎯 My approach
-
-- Learn by building practical projects.
-- Keep improving usability, design and reliability.
-- Make projects accessible and useful.
-- Grow consistently, one commit at a time.
+## ✦ Beyond the code
 
 <div align="center">
 
-### Thanks for stopping by! ✨
+<table>
+<tr>
+<td align="center" width="33%">
+<h3>🔍 Stay Curious</h3>
+Explore ideas, ask questions and keep learning.
+</td>
+<td align="center" width="33%">
+<h3>⚡ Build with Purpose</h3>
+Turn useful ideas into practical digital experiences.
+</td>
+<td align="center" width="33%">
+<h3>📈 Keep Evolving</h3>
+Improve every detail through consistency and iteration.
+</td>
+</tr>
+</table>
 
-*Still learning. Still building. Always improving.*
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,55:312e81,100:111827&height=100&section=footer" width="100%" alt="Decorative footer"/>
+### “Small steps. Real progress. Better every day.”
+
+<sub>Thanks for visiting my profile — let's keep creating. ✨</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,55:312e81,100:111827&height=110&section=footer" width="100%" alt="Decorative footer"/>
 
 </div>
