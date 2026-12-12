@@ -26,10 +26,10 @@ I turn ideas into practical digital experiences, learn by experimenting, and kee
 
 | Project | What it does | Explore |
 |:--|:--|:--|
-| **STREAVIO** | Habit tracking, focus and personal growth | [Live site](https://streavio-suraj-87ce.vercel.app/) · [Source](https://github.com/SurajKrChauhan/streavio) |
-| **OZ Centre** | Productivity and project management workspace | [Live site](https://nexus-command-center-suraj-87ce.vercel.app/) · [Source](https://github.com/SurajKrChauhan/nexus-command-center) |
-| **Spendly** | Income, expenses and spending insights | [Live site](https://suraj-expense-tracker.vercel.app/) |
-| **The Mock Test** | Online exam practice and instant answer explanations | [Live site](https://surajkrchauhan.github.io/biology-quiz/) · [Source](https://github.com/SurajKrChauhan/biology-quiz) |
+| **STREAVIO** | Habit tracking, focus and personal growth | <a href="https://streavio-suraj-87ce.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20SITE-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="STREAVIO live site"/></a> <a href="https://github.com/SurajKrChauhan/streavio"><img src="https://img.shields.io/badge/SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="STREAVIO source"/></a> |
+| **OZ Centre** | Productivity and project management workspace | <a href="https://nexus-command-center-suraj-87ce.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20SITE-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="OZ Centre live site"/></a> <a href="https://github.com/SurajKrChauhan/nexus-command-center"><img src="https://img.shields.io/badge/SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="OZ Centre source"/></a> |
+| **Spendly** | Income, expenses and spending insights | <a href="https://suraj-expense-tracker.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20SITE-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Spendly live site"/></a> |
+| **The Mock Test** | Online exam practice and instant answer explanations | <a href="https://surajkrchauhan.github.io/biology-quiz/"><img src="https://img.shields.io/badge/LIVE%20SITE-0F766E?style=for-the-badge&logo=githubpages&logoColor=white" alt="The Mock Test live site"/></a> <a href="https://github.com/SurajKrChauhan/biology-quiz"><img src="https://img.shields.io/badge/SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="The Mock Test source"/></a> |
 
 ### 📊 My projects by focus
 
@@ -53,7 +53,7 @@ A calm habit tracker with a warm editorial interface and forest-green visual ide
 - Analytics, activity heatmap and JSON backup/restore
 - Data stays in the browser on the user's device
 
-**[Open STREAVIO](https://streavio-suraj-87ce.vercel.app/)** · **[View source code](https://github.com/SurajKrChauhan/streavio)**
+<a href="https://streavio-suraj-87ce.vercel.app/"><img src="https://img.shields.io/badge/OPEN%20STREAVIO-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Open STREAVIO"/></a> <a href="https://github.com/SurajKrChauhan/streavio"><img src="https://img.shields.io/badge/VIEW%20SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="STREAVIO source code"/></a>
 
 ### 🧭 OZ Centre — Command Center
 
@@ -63,7 +63,7 @@ A personal workspace for organizing projects and tasks with visual progress insi
 - Priority and status tracking
 - Progress charts and completion analytics
 
-**[Open OZ Centre](https://nexus-command-center-suraj-87ce.vercel.app/)** · **[View source code](https://github.com/SurajKrChauhan/nexus-command-center)**
+<a href="https://nexus-command-center-suraj-87ce.vercel.app/"><img src="https://img.shields.io/badge/OPEN%20OZ%20CENTRE-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Open OZ Centre"/></a> <a href="https://github.com/SurajKrChauhan/nexus-command-center"><img src="https://img.shields.io/badge/VIEW%20SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="OZ Centre source code"/></a>
 
 ### 💸 Spendly — Expense Tracker
 
@@ -73,7 +73,7 @@ A personal finance dashboard to record income and expenses and understand spendi
 - Monthly overview
 - Spending breakdown and charts
 
-**[Open Spendly](https://suraj-expense-tracker.vercel.app/)**
+<a href="https://suraj-expense-tracker.vercel.app/"><img src="https://img.shields.io/badge/OPEN%20SPENDLY-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Open Spendly"/></a>
 
 ### 📝 The Mock Test — Exam Practice
 
@@ -84,7 +84,7 @@ A browser-based practice platform designed for subject-wise and chapter-wise lea
 - Instant answer feedback and explanations
 - Results with correct, incorrect and skipped answers
 
-**[Open The Mock Test](https://surajkrchauhan.github.io/biology-quiz/)** · **[View source code](https://github.com/SurajKrChauhan/biology-quiz)**
+<a href="https://surajkrchauhan.github.io/biology-quiz/"><img src="https://img.shields.io/badge/OPEN%20MOCK%20TEST-0F766E?style=for-the-badge&logo=githubpages&logoColor=white" alt="Open The Mock Test"/></a> <a href="https://github.com/SurajKrChauhan/biology-quiz"><img src="https://img.shields.io/badge/VIEW%20SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="The Mock Test source code"/></a>
 
 ---
 
