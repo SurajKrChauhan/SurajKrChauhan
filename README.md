@@ -34,14 +34,11 @@ I turn ideas into practical digital experiences, learn by experimenting, and kee
 
 ### 📊 My projects by focus
 
-```mermaid
-pie showData
-    title Featured project areas
-    "Habits & Growth — STREAVIO" : 1
-    "Productivity — OZ Centre" : 1
-    "Personal Finance — Spendly" : 1
-    "Education — The Mock Test" : 1
-```
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/SurajKrChauhan/SurajKrChauhan/main/assets/project-focus.svg" width="100%" alt="Featured project areas: STREAVIO, OZ Centre, Spendly and The Mock Test"/>
+
+</div>
 
 ---
 
