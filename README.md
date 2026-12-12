@@ -8,7 +8,7 @@
 
 I turn ideas into practical digital experiences, learn by experimenting, and keep improving with every project.
 
-<a href="https://suraj-kr-chauhan.vercel.app/">Portfolio ↗</a> &nbsp; · &nbsp; <a href="https://github.com/SurajKrChauhan">GitHub Profile ↗</a>
+<a href="https://suraj-kr-chauhan.vercel.app/"><img src="https://img.shields.io/badge/VISIT%20PORTFOLIO-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit Portfolio"/></a> &nbsp; <a href="https://github.com/SurajKrChauhan"><img src="https://img.shields.io/badge/GITHUB%20PROFILE-334155?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/></a>
 
 </div>
 
@@ -124,6 +124,6 @@ A browser-based practice platform designed for subject-wise and chapter-wise lea
 
 **Thanks for stopping by — let's keep building.** ✨
 
-<a href="https://suraj-kr-chauhan.vercel.app/">Visit my portfolio ↗</a>
+<a href="https://suraj-kr-chauhan.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my portfolio"/></a>
 
 </div>
