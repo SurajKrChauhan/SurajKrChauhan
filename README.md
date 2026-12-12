@@ -36,7 +36,7 @@ I turn ideas into practical digital experiences, learn by experimenting, and kee
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SurajKrChauhan/SurajKrChauhan/main/assets/project-focus.svg" width="100%" alt="Featured project areas: STREAVIO, OZ Centre, Spendly, The Mock Test and MyWatchLog"/>
+<img src="https://raw.githubusercontent.com/SurajKrChauhan/SurajKrChauhan/main/assets/project-focus.svg?v=2" width="100%" alt="Featured project areas: STREAVIO, OZ Centre, Spendly, The Mock Test and MyWatchLog"/>
 
 </div>
 
