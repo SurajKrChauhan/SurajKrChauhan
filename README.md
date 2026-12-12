@@ -18,7 +18,7 @@ I turn ideas into practical digital experiences, learn by experimenting, and kee
 
 <div align="center">
 
-| **04** | **03** | **01** |
+| **05** | **04** | **01** |
 |:---:|:---:|:---:|
 | Featured projects | Public project repositories linked | Personal portfolio |
 
@@ -30,12 +30,13 @@ I turn ideas into practical digital experiences, learn by experimenting, and kee
 | **OZ Centre** | Productivity and project management workspace | <a href="https://nexus-command-center-suraj-87ce.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20SITE-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="OZ Centre live site"/></a> <a href="https://github.com/SurajKrChauhan/nexus-command-center"><img src="https://img.shields.io/badge/SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="OZ Centre source"/></a> |
 | **Spendly** | Income, expenses and spending insights | <a href="https://suraj-expense-tracker.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20SITE-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Spendly live site"/></a> <a href="https://github.com/SurajKrChauhan/SurajKrChauhan/tree/main/Spendly"><img src="https://img.shields.io/badge/SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="Spendly source code"/></a> |
 | **The Mock Test** | Online exam practice and instant answer explanations | <a href="https://surajkrchauhan.github.io/biology-quiz/"><img src="https://img.shields.io/badge/LIVE%20SITE-0F766E?style=for-the-badge&logo=githubpages&logoColor=white" alt="The Mock Test live site"/></a> <a href="https://github.com/SurajKrChauhan/biology-quiz"><img src="https://img.shields.io/badge/SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="The Mock Test source"/></a> |
+| **MyWatchLog** | Discover and track movies, TV shows and anime; manage watchlists, favourites and viewing progress | <a href="https://mywatchlog-green.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20SITE-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="MyWatchLog live site"/></a> <a href="https://github.com/SurajKrChauhan/mywatchlog"><img src="https://img.shields.io/badge/SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="MyWatchLog source"/></a> |
 
 ### 📊 My projects by focus
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SurajKrChauhan/SurajKrChauhan/main/assets/project-focus.svg" width="100%" alt="Featured project areas: STREAVIO, OZ Centre, Spendly and The Mock Test"/>
+<img src="https://raw.githubusercontent.com/SurajKrChauhan/SurajKrChauhan/main/assets/project-focus.svg" width="100%" alt="Featured project areas: STREAVIO, OZ Centre, Spendly, The Mock Test and MyWatchLog"/>
 
 </div>
 
@@ -85,6 +86,18 @@ A browser-based practice platform designed for subject-wise and chapter-wise lea
 - Results with correct, incorrect and skipped answers
 
 <a href="https://surajkrchauhan.github.io/biology-quiz/"><img src="https://img.shields.io/badge/OPEN%20MOCK%20TEST-0F766E?style=for-the-badge&logo=githubpages&logoColor=white" alt="Open The Mock Test"/></a> <a href="https://github.com/SurajKrChauhan/biology-quiz"><img src="https://img.shields.io/badge/VIEW%20SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="The Mock Test source code"/></a>
+
+### 🎬 MyWatchLog — Movie & TV Tracker
+
+A cinematic tracking platform to discover movies, TV shows and anime, and keep your personal watch journey organized.
+
+- Discover titles and search across movies, series and anime
+- Organize a personal watchlist, favourites, currently watching and watched collection
+- Filter discovery by genre, release year and rating; sort results by popularity, rating or newest
+- View your collection and watch progress in a personal dashboard
+- Library data is stored locally in your browser
+
+<a href="https://mywatchlog-green.vercel.app/"><img src="https://img.shields.io/badge/OPEN%20MYWATCHLOG-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Open MyWatchLog"/></a> <a href="https://github.com/SurajKrChauhan/mywatchlog"><img src="https://img.shields.io/badge/VIEW%20SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="MyWatchLog source code"/></a>
 
 ---
 
