@@ -22,21 +22,21 @@ I enjoy turning ideas into useful digital projects and improving them one step a
 <table>
 <tr>
 <td align="center" width="33%">
-<strong>03</strong><br/>
+<strong>04</strong><br/>
 <sub>PROJECTS</sub>
 </td>
 <td align="center" width="33%">
-<strong>03</strong><br/>
+<strong>04</strong><br/>
 <sub>LIVE WEBSITES</sub>
 </td>
 <td align="center" width="33%">
-<strong>03</strong><br/>
-<sub>DOMAINS</sub>
+<strong>04</strong><br/>
+<sub>PROJECT DOMAINS</sub>
 </td>
 </tr>
 </table>
 
-<img src="https://img.shields.io/badge/PORTFOLIO-3%20ACTIVE%20PROJECTS-312e81?style=for-the-badge&labelColor=111827" alt="Three portfolio projects"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-4%20ACTIVE%20PROJECTS-312e81?style=for-the-badge&labelColor=111827" alt="Four portfolio projects"/>
 
 </div>
 
@@ -44,6 +44,7 @@ I enjoy turning ideas into useful digital projects and improving them one step a
 
 | Project | Focus area | Status |
 |:--|:--|:--:|
+| **[STREAVIO](https://streavio-suraj-87ce.vercel.app/)** | Habits, focus & personal growth | 🟢 Live |
 | **[OZ Centre](https://nexus-command-center-suraj-87ce.vercel.app/)** | Productivity & project management | 🟢 Live |
 | **[Spendly](https://suraj-expense-tracker.vercel.app/)** | Personal finance & expense tracking | 🟢 Live |
 | **[The Mock Test](https://surajkrchauhan.github.io/biology-quiz/)** | Education & exam practice | 🟢 Live |
@@ -53,10 +54,25 @@ I enjoy turning ideas into useful digital projects and improving them one step a
 ```mermaid
 pie showData
     title Project portfolio
+    "Habits & Growth — STREAVIO" : 1
     "Productivity — OZ Centre" : 1
     "Finance — Spendly" : 1
     "Education — The Mock Test" : 1
 ```
+
+---
+
+### STREAVIO — Habits · Focus · Growth
+
+A calm, focused habit tracker designed to turn small daily actions into lasting progress. Built with a warm editorial interface and a forest-green visual identity.
+
+- Create, edit and organize habits by category
+- Daily check-ins, streak tracking and progress ring
+- Weekly activity chart and monthly consistency calendar
+- Analytics, 12-week activity heatmap and JSON backup/restore
+- Browser-local data storage — no account required
+
+**[🌐 Visit STREAVIO](https://streavio-suraj-87ce.vercel.app/)** · **[📂 Explore the source code](https://github.com/SurajKrChauhan/streavio)**
 
 ---
 
@@ -105,6 +121,7 @@ A browser-based exam practice platform designed around subject-wise and chapter-
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222)
 ![JSON](https://img.shields.io/badge/JSON-292929?style=for-the-badge&logo=json&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 </div>
 
