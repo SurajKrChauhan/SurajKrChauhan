@@ -28,7 +28,7 @@ I turn ideas into practical digital experiences, learn by experimenting, and kee
 |:--|:--|:--|
 | **STREAVIO** | Habit tracking, focus and personal growth | <a href="https://streavio-suraj-87ce.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20SITE-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="STREAVIO live site"/></a> <a href="https://github.com/SurajKrChauhan/streavio"><img src="https://img.shields.io/badge/SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="STREAVIO source"/></a> |
 | **OZ Centre** | Productivity and project management workspace | <a href="https://nexus-command-center-suraj-87ce.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20SITE-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="OZ Centre live site"/></a> <a href="https://github.com/SurajKrChauhan/nexus-command-center"><img src="https://img.shields.io/badge/SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="OZ Centre source"/></a> |
-| **Spendly** | Income, expenses and spending insights | <a href="https://suraj-expense-tracker.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20SITE-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Spendly live site"/></a> |
+| **Spendly** | Income, expenses and spending insights | <a href="https://suraj-expense-tracker.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20SITE-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Spendly live site"/></a> <a href="https://github.com/SurajKrChauhan/SurajKrChauhan/tree/main/Spendly"><img src="https://img.shields.io/badge/SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="Spendly source code"/></a> |
 | **The Mock Test** | Online exam practice and instant answer explanations | <a href="https://surajkrchauhan.github.io/biology-quiz/"><img src="https://img.shields.io/badge/LIVE%20SITE-0F766E?style=for-the-badge&logo=githubpages&logoColor=white" alt="The Mock Test live site"/></a> <a href="https://github.com/SurajKrChauhan/biology-quiz"><img src="https://img.shields.io/badge/SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="The Mock Test source"/></a> |
 
 ### 📊 My projects by focus
@@ -73,7 +73,7 @@ A personal finance dashboard to record income and expenses and understand spendi
 - Monthly overview
 - Spending breakdown and charts
 
-<a href="https://suraj-expense-tracker.vercel.app/"><img src="https://img.shields.io/badge/OPEN%20SPENDLY-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Open Spendly"/></a>
+<a href="https://suraj-expense-tracker.vercel.app/"><img src="https://img.shields.io/badge/OPEN%20SPENDLY-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Open Spendly"/></a> <a href="https://github.com/SurajKrChauhan/SurajKrChauhan/tree/main/Spendly"><img src="https://img.shields.io/badge/VIEW%20SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="Spendly source code"/></a>
 
 ### 📝 The Mock Test — Exam Practice
 
