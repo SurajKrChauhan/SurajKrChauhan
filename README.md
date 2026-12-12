@@ -1,114 +1,94 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:312e81,100:0f766e&height=190&section=header&text=Suraj%20Kr.%20Chauhan&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Building%20ideas%20into%20real%20projects&descAlignY=60&descSize=16" width="100%" alt="Suraj Kr. Chauhan — GitHub profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:312e81,100:0f766e&height=200&section=header&text=Suraj%20Kumar%20Chauhan&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=I%20learn%20by%20building%20real%20things&descAlignY=60&descSize=16" width="100%" alt="Suraj Kumar Chauhan profile banner"/>
 
-### Hi, I'm Suraj 👋
+# Hi, I'm Suraj 👋
 
-**Aspiring developer · Independent learner · Project builder**
+**Aspiring Developer · Independent Learner · Project Builder**
 
-I enjoy turning ideas into useful digital projects and improving them one step at a time.
+I turn ideas into practical digital experiences, learn by experimenting, and keep improving with every project.
 
-[![GitHub](https://img.shields.io/badge/GitHub-SurajKrChauhan-181717?style=for-the-badge&logo=github)](https://github.com/SurajKrChauhan)
-[![The Mock Test](https://img.shields.io/badge/Project-The%20Mock%20Test-2563eb?style=for-the-badge&logo=googleclassroom&logoColor=white)](https://surajkrchauhan.github.io/biology-quiz/)
+[![Portfolio](https://img.shields.io/badge/Explore-My%20Portfolio-0f766e?style=for-the-badge&logo=vercel&logoColor=white)](https://suraj-kr-chauhan.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github)](https://github.com/SurajKrChauhan)
 
 </div>
 
 ---
 
-## 🚀 What I'm building
+## 🚀 Featured work
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="33%">
-<strong>04</strong><br/>
-<sub>PROJECTS</sub>
-</td>
-<td align="center" width="33%">
-<strong>04</strong><br/>
-<sub>LIVE WEBSITES</sub>
-</td>
-<td align="center" width="33%">
-<strong>04</strong><br/>
-<sub>PROJECT DOMAINS</sub>
-</td>
-</tr>
-</table>
-
-<img src="https://img.shields.io/badge/PORTFOLIO-4%20ACTIVE%20PROJECTS-312e81?style=for-the-badge&labelColor=111827" alt="Four portfolio projects"/>
+| **04** | **03** | **01** |
+|:---:|:---:|:---:|
+| Featured projects | Public project repositories linked | Personal portfolio |
 
 </div>
 
-### 📌 Project portfolio
+| Project | What it does | Explore |
+|:--|:--|:--|
+| **STREAVIO** | Habit tracking, focus and personal growth | [Live site](https://streavio-suraj-87ce.vercel.app/) · [Source](https://github.com/SurajKrChauhan/streavio) |
+| **OZ Centre** | Productivity and project management workspace | [Live site](https://nexus-command-center-suraj-87ce.vercel.app/) · [Source](https://github.com/SurajKrChauhan/nexus-command-center) |
+| **Spendly** | Income, expenses and spending insights | [Live site](https://suraj-expense-tracker.vercel.app/) |
+| **The Mock Test** | Online exam practice and instant answer explanations | [Live site](https://surajkrchauhan.github.io/biology-quiz/) · [Source](https://github.com/SurajKrChauhan/biology-quiz) |
 
-| Project | Focus area | Status |
-|:--|:--|:--:|
-| **[STREAVIO](https://streavio-suraj-87ce.vercel.app/)** | Habits, focus & personal growth | 🟢 Live |
-| **[OZ Centre](https://nexus-command-center-suraj-87ce.vercel.app/)** | Productivity & project management | 🟢 Live |
-| **[Spendly](https://suraj-expense-tracker.vercel.app/)** | Personal finance & expense tracking | 🟢 Live |
-| **[The Mock Test](https://surajkrchauhan.github.io/biology-quiz/)** | Education & exam practice | 🟢 Live |
-
-### 📊 Projects by category
+### 📊 My projects by focus
 
 ```mermaid
 pie showData
-    title Project portfolio
+    title Featured project areas
     "Habits & Growth — STREAVIO" : 1
     "Productivity — OZ Centre" : 1
-    "Finance — Spendly" : 1
+    "Personal Finance — Spendly" : 1
     "Education — The Mock Test" : 1
 ```
 
 ---
 
-### STREAVIO — Habits · Focus · Growth
+## ✨ A closer look
 
-A calm, focused habit tracker designed to turn small daily actions into lasting progress. Built with a warm editorial interface and a forest-green visual identity.
+### 🌿 STREAVIO — Habits · Focus · Growth
 
-- Create, edit and organize habits by category
-- Daily check-ins, streak tracking and progress ring
+A calm habit tracker with a warm editorial interface and forest-green visual identity. Built to make consistent progress feel simple.
+
+- Create and organize habits by category
+- Daily check-ins, streaks and progress tracking
 - Weekly activity chart and monthly consistency calendar
-- Analytics, 12-week activity heatmap and JSON backup/restore
-- Browser-local data storage — no account required
+- Analytics, activity heatmap and JSON backup/restore
+- Data stays in the browser on the user's device
 
-**[🌐 Visit STREAVIO](https://streavio-suraj-87ce.vercel.app/)** · **[📂 Explore the source code](https://github.com/SurajKrChauhan/streavio)**
+**[Open STREAVIO](https://streavio-suraj-87ce.vercel.app/)** · **[View source code](https://github.com/SurajKrChauhan/streavio)**
 
----
+### 🧭 OZ Centre — Command Center
 
-### OZ Centre — Command Center
-A personal productivity workspace for managing projects and tasks, with a premium dashboard and visual progress analytics.
+A personal workspace for organizing projects and tasks with visual progress insights.
 
 - Project and task management
-- Live progress charts and task-completion analytics
 - Priority and status tracking
-- Browser-local workspace storage
+- Progress charts and completion analytics
 
-**[🌐 Visit OZ Centre](https://nexus-command-center-suraj-87ce.vercel.app/)** · **[📂 Explore the source code](https://github.com/SurajKrChauhan/nexus-command-center)**
+**[Open OZ Centre](https://nexus-command-center-suraj-87ce.vercel.app/)** · **[View source code](https://github.com/SurajKrChauhan/nexus-command-center)**
 
----
+### 💸 Spendly — Expense Tracker
 
-### Spendly — Expense Tracker
-A clean personal finance dashboard for tracking income and expenses and understanding spending patterns.
+A personal finance dashboard to record income and expenses and understand spending patterns.
 
 - Income and expense tracking
-- Monthly expense overview
-- Spending breakdown and visual charts
+- Monthly overview
+- Spending breakdown and charts
 
-**[🌐 Visit Expense Tracker](https://suraj-expense-tracker.vercel.app/)**
+**[Open Spendly](https://suraj-expense-tracker.vercel.app/)**
 
----
+### 📝 The Mock Test — Exam Practice
 
-### The Mock Test
-A browser-based exam practice platform designed around subject-wise and chapter-wise learning.
+A browser-based practice platform designed for subject-wise and chapter-wise learning.
 
-- Timed objective-question tests
-- Numbered question navigation
+- Timed objective tests
+- Question navigation
 - Instant answer feedback and explanations
-- Score summaries with correct, incorrect and skipped answers
-- A reusable structure for adding more tests
+- Results with correct, incorrect and skipped answers
 
-**[🌐 Visit the live website](https://surajkrchauhan.github.io/biology-quiz/)** · **[📂 Explore the source code](https://github.com/SurajKrChauhan/biology-quiz)**
+**[Open The Mock Test](https://surajkrchauhan.github.io/biology-quiz/)** · **[View source code](https://github.com/SurajKrChauhan/biology-quiz)**
 
 ---
 
@@ -120,53 +100,36 @@ A browser-based exam practice platform designed around subject-wise and chapter-
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222)
 ![JSON](https://img.shields.io/badge/JSON-292929?style=for-the-badge&logo=json&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 </div>
 
-## 📊 GitHub at a glance
+## 📈 GitHub activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SurajKrChauhan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SurajKrChauhan&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=SurajKrChauhan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub profile statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SurajKrChauhan&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages"/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=SurajKrChauhan&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=SurajKrChauhan&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
 </div>
 
 ---
 
-## ✦ Beyond the code
+## 💡 What drives me
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="33%">
-<h3>🔍 Stay Curious</h3>
-Explore ideas, ask questions and keep learning.
-</td>
-<td align="center" width="33%">
-<h3>⚡ Build with Purpose</h3>
-Turn useful ideas into practical digital experiences.
-</td>
-<td align="center" width="33%">
-<h3>📈 Keep Evolving</h3>
-Improve every detail through consistency and iteration.
-</td>
-</tr>
-</table>
-
-<br/>
+| 🔍 Stay Curious | ⚡ Build with Purpose | 📈 Keep Evolving |
+|:--:|:--:|:--:|
+| Keep learning and exploring ideas. | Turn useful ideas into real experiences. | Improve through consistency and iteration. |
 
 ### “Small steps. Real progress. Better every day.”
 
-<sub>Thanks for visiting my profile — let's keep creating. ✨</sub>
+**Thanks for stopping by — let's keep building.** ✨
 
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,55:312e81,100:111827&height=110&section=footer" width="100%" alt="Decorative footer"/>
+[![Visit my portfolio](https://img.shields.io/badge/🌐_Visit_My_Portfolio-suraj--kr--chauhan.vercel.app-0f766e?style=for-the-badge)](https://suraj-kr-chauhan.vercel.app/)
 
 </div>
