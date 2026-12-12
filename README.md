@@ -17,6 +17,49 @@ I enjoy turning ideas into useful digital projects and improving them one step a
 
 ## 🚀 What I'm building
 
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+<strong>03</strong><br/>
+<sub>PROJECTS</sub>
+</td>
+<td align="center" width="33%">
+<strong>03</strong><br/>
+<sub>LIVE WEBSITES</sub>
+</td>
+<td align="center" width="33%">
+<strong>03</strong><br/>
+<sub>DOMAINS</sub>
+</td>
+</tr>
+</table>
+
+<img src="https://img.shields.io/badge/PORTFOLIO-3%20ACTIVE%20PROJECTS-312e81?style=for-the-badge&labelColor=111827" alt="Three portfolio projects"/>
+
+</div>
+
+### 📌 Project portfolio
+
+| Project | Focus area | Status |
+|:--|:--|:--:|
+| **[OZ Centre](https://nexus-command-center-suraj-87ce.vercel.app/)** | Productivity & project management | 🟢 Live |
+| **[Spendly](https://suraj-expense-tracker.vercel.app/)** | Personal finance & expense tracking | 🟢 Live |
+| **[The Mock Test](https://surajkrchauhan.github.io/biology-quiz/)** | Education & exam practice | 🟢 Live |
+
+### 📊 Projects by category
+
+```mermaid
+pie showData
+    title Project portfolio
+    "Productivity — OZ Centre" : 1
+    "Finance — Spendly" : 1
+    "Education — The Mock Test" : 1
+```
+
+---
+
 ### OZ Centre — Command Center
 A personal productivity workspace for managing projects and tasks, with a premium dashboard and visual progress analytics.
 
