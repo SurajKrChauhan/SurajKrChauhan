@@ -36,9 +36,17 @@ I turn ideas into practical digital experiences, learn by experimenting, and kee
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SurajKrChauhan/SurajKrChauhan/main/assets/project-focus.svg?v=2" width="100%" alt="Featured project areas: STREAVIO, OZ Centre, Spendly, The Mock Test and MyWatchLog"/>
+<img src="https://raw.githubusercontent.com/SurajKrChauhan/SurajKrChauhan/main/assets/project-focus.svg?raw=1&v=3" width="100%" alt="Five project focus areas including MyWatchLog"/>
 
 </div>
+
+| Project | Focus area |
+|:--|:--|
+| **STREAVIO** | Habits, focus & personal growth |
+| **OZ Centre** | Productivity & project management |
+| **Spendly** | Personal finance & expense tracking |
+| **The Mock Test** | Education & exam practice |
+| **MyWatchLog** | Movies, TV shows, anime & watchlist tracking |
 
 ---
 
