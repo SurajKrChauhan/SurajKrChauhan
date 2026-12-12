@@ -30,6 +30,29 @@ A browser-based exam practice platform designed around subject-wise and chapter-
 
 ---
 
+### OZ Centre — Command Center
+A personal productivity workspace for managing projects and tasks, with a premium dashboard and visual progress analytics.
+
+- Project and task management
+- Live progress charts and task-completion analytics
+- Priority and status tracking
+- Browser-local workspace storage
+
+**[🌐 Visit OZ Centre](https://nexus-command-center-suraj-87ce.vercel.app/)** · **[📂 Explore the source code](https://github.com/SurajKrChauhan/nexus-command-center)**
+
+---
+
+### Spendly — Expense Tracker
+A clean personal finance dashboard for tracking income and expenses and understanding spending patterns.
+
+- Income and expense tracking
+- Monthly expense overview
+- Spending breakdown and visual charts
+
+**[🌐 Visit Expense Tracker](https://suraj-expense-tracker.vercel.app/)**
+
+---
+
 ## 🧰 Tools & technologies
 
 <div align="center">
