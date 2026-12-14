@@ -1,19 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-labelledby="title desc">
 <title id="title">Featured project areas</title>
-<desc id="desc">Five projects: STREAVIO for habits and growth, OZ Centre for productivity, Spendly for personal finance, The Mock Test for education, and MyWatchLog for entertainment tracking.</desc>
+<desc id="desc">Six projects: STREAVIO for habits and growth, OZ Centre for productivity, Spendly for personal finance, The Mock Test for education, MyWatchLog for entertainment tracking, and DevKit for developer utilities.</desc>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#1e293b"/></linearGradient></defs>
 <rect width="900" height="330" rx="22" fill="url(#bg)"/>
 <text x="42" y="48" fill="#f8fafc" font-family="Arial,sans-serif" font-size="23" font-weight="700">Featured project areas</text>
 <text x="42" y="73" fill="#94a3b8" font-family="Arial,sans-serif" font-size="13">A snapshot of what I build</text>
 <circle cx="190" cy="185" r="78" fill="none" stroke="#334155" stroke-width="25"/>
 <g transform="rotate(-90 190 185)" fill="none" stroke-width="25">
-<circle cx="190" cy="185" r="78" stroke="#34d399" stroke-dasharray="98.02 392.07"/>
-<circle cx="190" cy="185" r="78" stroke="#60a5fa" stroke-dasharray="98.02 392.07" stroke-dashoffset="-98.02"/>
-<circle cx="190" cy="185" r="78" stroke="#fbbf24" stroke-dasharray="98.02 392.07" stroke-dashoffset="-196.04"/>
-<circle cx="190" cy="185" r="78" stroke="#c084fc" stroke-dasharray="98.02 392.07" stroke-dashoffset="-294.06"/>
-<circle cx="190" cy="185" r="78" stroke="#38bdf8" stroke-dasharray="98.02 392.07" stroke-dashoffset="-392.08"/>
+<circle cx="190" cy="185" r="78" stroke="#34d399" stroke-dasharray="81.68 408.40"/>
+<circle cx="190" cy="185" r="78" stroke="#60a5fa" stroke-dasharray="81.68 408.40" stroke-dashoffset="-81.68"/>
+<circle cx="190" cy="185" r="78" stroke="#fbbf24" stroke-dasharray="81.68 408.40" stroke-dashoffset="-163.36"/>
+<circle cx="190" cy="185" r="78" stroke="#c084fc" stroke-dasharray="81.68 408.40" stroke-dashoffset="-245.04"/>
+<circle cx="190" cy="185" r="78" stroke="#38bdf8" stroke-dasharray="81.68 408.40" stroke-dashoffset="-326.72"/>
+<circle cx="190" cy="185" r="78" stroke="#fb7185" stroke-dasharray="81.68 408.40" stroke-dashoffset="-408.40"/>
 </g>
-<text x="190" y="181" text-anchor="middle" fill="#f8fafc" font-family="Arial,sans-serif" font-size="35" font-weight="700">05</text>
+<text x="190" y="181" text-anchor="middle" fill="#f8fafc" font-family="Arial,sans-serif" font-size="35" font-weight="700">06</text>
 <text x="190" y="204" text-anchor="middle" fill="#94a3b8" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.5">PROJECTS</text>
 <g font-family="Arial,sans-serif">
 <circle cx="390" cy="112" r="7" fill="#34d399"/><text x="412" y="117" fill="#f8fafc" font-size="17" font-weight="700">STREAVIO</text><text x="412" y="138" fill="#94a3b8" font-size="13">Habits &amp; Growth</text>
@@ -21,6 +22,7 @@
 <circle cx="650" cy="112" r="7" fill="#fbbf24"/><text x="672" y="117" fill="#f8fafc" font-size="17" font-weight="700">Spendly</text><text x="672" y="138" fill="#94a3b8" font-size="13">Personal Finance</text>
 <circle cx="650" cy="184" r="7" fill="#c084fc"/><text x="672" y="189" fill="#f8fafc" font-size="17" font-weight="700">The Mock Test</text><text x="672" y="210" fill="#94a3b8" font-size="13">Education</text>
 <circle cx="390" cy="256" r="7" fill="#38bdf8"/><text x="412" y="261" fill="#f8fafc" font-size="17" font-weight="700">MyWatchLog</text><text x="412" y="282" fill="#94a3b8" font-size="13">Entertainment Tracking</text>
+<circle cx="650" cy="256" r="7" fill="#fb7185"/><text x="672" y="261" fill="#f8fafc" font-size="17" font-weight="700">DevKit</text><text x="672" y="282" fill="#94a3b8" font-size="13">Developer Utilities</text>
 </g>
-<text x="42" y="310" fill="#64748b" font-family="Arial,sans-serif" font-size="11">Five projects · Five different areas of building</text>
+<text x="42" y="310" fill="#64748b" font-family="Arial,sans-serif" font-size="11">Six projects · Six different areas of building</text>
 </svg>
