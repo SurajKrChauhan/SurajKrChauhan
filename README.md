@@ -18,7 +18,7 @@ I turn ideas into practical digital experiences, learn by experimenting, and kee
 
 <div align="center">
 
-| **06** | **05** | **01** |
+| **07** | **06** | **01** |
 |:---:|:---:|:---:|
 | Featured projects | Public project repositories linked | Personal portfolio |
 
@@ -32,6 +32,7 @@ I turn ideas into practical digital experiences, learn by experimenting, and kee
 | **The Mock Test** | Online exam practice and instant answer explanations | <a href="https://surajkrchauhan.github.io/biology-quiz/"><img src="https://img.shields.io/badge/LIVE%20SITE-0F766E?style=for-the-badge&logo=githubpages&logoColor=white" alt="The Mock Test live site"/></a> <a href="https://github.com/SurajKrChauhan/biology-quiz"><img src="https://img.shields.io/badge/SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="The Mock Test source"/></a> |
 | **MyWatchLog** | Discover and track movies, TV shows and anime; manage watchlists, favourites and viewing progress | <a href="https://mywatchlog-green.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20SITE-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="MyWatchLog live site"/></a> <a href="https://github.com/SurajKrChauhan/mywatchlog"><img src="https://img.shields.io/badge/SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="MyWatchLog source"/></a> |
 | **Study Focus** | Gamified focus timer: complete focus sessions, earn virtual cash, unlock ranks and achievements | <a href="https://study-focus-black.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20SITE-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Study Focus live site"/></a> <a href="https://github.com/SurajKrChauhan/study_focus"><img src="https://img.shields.io/badge/SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="Study Focus source"/></a> |
+| **DevKit** | 10 browser-based developer utilities: JSON, Base64, URL, text, UUID, color, password, timestamp and HTML tools | <a href="https://surajkrchauhan.github.io/devkit-developer-toolbox/"><img src="https://img.shields.io/badge/LIVE%20SITE-0F766E?style=for-the-badge&logo=githubpages&logoColor=white" alt="DevKit live site"/></a> <a href="https://github.com/SurajKrChauhan/devkit-developer-toolbox"><img src="https://img.shields.io/badge/SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="DevKit source"/></a> |
 
 ### 📊 My projects by focus
 
@@ -48,6 +49,7 @@ I turn ideas into practical digital experiences, learn by experimenting, and kee
 | **Spendly** | Personal finance & expense tracking |
 | **The Mock Test** | Education & exam practice |
 | **MyWatchLog** | Movies, TV shows, anime & watchlist tracking |
+| **DevKit** | Developer utilities & productivity |
 | **Study Focus** | Focus timer, virtual rewards & gamified productivity |
 
 ---
@@ -108,6 +110,17 @@ A vibrant focus timer that turns focused study or work sessions into a playful p
 - Responsive cosmic-inspired interface with animated visual effects
 
 <a href="https://study-focus-black.vercel.app/"><img src="https://img.shields.io/badge/OPEN%20STUDY%20FOCUS-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Open Study Focus"/></a> <a href="https://github.com/SurajKrChauhan/study_focus"><img src="https://img.shields.io/badge/VIEW%20SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="Study Focus source code"/></a>
+
+### 🧰 DevKit — Developer Toolbox
+
+A free, responsive and privacy-first collection of everyday developer utilities built with HTML, CSS and vanilla JavaScript.
+
+- 10 tools including JSON formatter, Base64 and URL converters, text case converter and UUID generator
+- Color studio, password strength checker and password generator
+- Unix timestamp converter and HTML entity encoder/decoder
+- Runs locally in the browser; no backend, installation or API keys required
+
+<a href="https://surajkrchauhan.github.io/devkit-developer-toolbox/"><img src="https://img.shields.io/badge/OPEN%20DEVKIT-0F766E?style=for-the-badge&logo=githubpages&logoColor=white" alt="Open DevKit"/></a> <a href="https://github.com/SurajKrChauhan/devkit-developer-toolbox"><img src="https://img.shields.io/badge/VIEW%20SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="DevKit source code"/></a>
 
 ### 🎬 MyWatchLog — Movie & TV Tracker
 
