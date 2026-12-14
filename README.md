@@ -18,7 +18,7 @@ I turn ideas into practical digital experiences, learn by experimenting, and kee
 
 <div align="center">
 
-| **05** | **04** | **01** |
+| **06** | **05** | **01** |
 |:---:|:---:|:---:|
 | Featured projects | Public project repositories linked | Personal portfolio |
 
@@ -31,6 +31,7 @@ I turn ideas into practical digital experiences, learn by experimenting, and kee
 | **Spendly** | Income, expenses and spending insights | <a href="https://suraj-expense-tracker.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20SITE-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Spendly live site"/></a> <a href="https://github.com/SurajKrChauhan/SurajKrChauhan/tree/main/Spendly"><img src="https://img.shields.io/badge/SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="Spendly source code"/></a> |
 | **The Mock Test** | Online exam practice and instant answer explanations | <a href="https://surajkrchauhan.github.io/biology-quiz/"><img src="https://img.shields.io/badge/LIVE%20SITE-0F766E?style=for-the-badge&logo=githubpages&logoColor=white" alt="The Mock Test live site"/></a> <a href="https://github.com/SurajKrChauhan/biology-quiz"><img src="https://img.shields.io/badge/SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="The Mock Test source"/></a> |
 | **MyWatchLog** | Discover and track movies, TV shows and anime; manage watchlists, favourites and viewing progress | <a href="https://mywatchlog-green.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20SITE-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="MyWatchLog live site"/></a> <a href="https://github.com/SurajKrChauhan/mywatchlog"><img src="https://img.shields.io/badge/SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="MyWatchLog source"/></a> |
+| **Focus Tycoon** | Gamified focus timer: complete focus sessions, earn virtual cash, unlock ranks and achievements | <a href="https://study-focus-black.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20SITE-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Focus Tycoon live site"/></a> <a href="https://github.com/SurajKrChauhan/study_focus"><img src="https://img.shields.io/badge/SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="Focus Tycoon source"/></a> |
 
 ### 📊 My projects by focus
 
@@ -47,6 +48,7 @@ I turn ideas into practical digital experiences, learn by experimenting, and kee
 | **Spendly** | Personal finance & expense tracking |
 | **The Mock Test** | Education & exam practice |
 | **MyWatchLog** | Movies, TV shows, anime & watchlist tracking |
+| **Focus Tycoon** | Focus timer, virtual rewards & gamified productivity |
 
 ---
 
@@ -94,6 +96,18 @@ A browser-based practice platform designed for subject-wise and chapter-wise lea
 - Results with correct, incorrect and skipped answers
 
 <a href="https://surajkrchauhan.github.io/biology-quiz/"><img src="https://img.shields.io/badge/OPEN%20MOCK%20TEST-0F766E?style=for-the-badge&logo=githubpages&logoColor=white" alt="Open The Mock Test"/></a> <a href="https://github.com/SurajKrChauhan/biology-quiz"><img src="https://img.shields.io/badge/VIEW%20SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="The Mock Test source code"/></a>
+
+### ⏳ Focus Tycoon — Gamified Focus Timer
+
+A vibrant focus timer that turns focused study or work sessions into a playful progression game.
+
+- Customizable focus sessions from 1 to 180 minutes, with quick time presets
+- Earn virtual cash for completed focus time and climb through ranks
+- Unlock achievements as your total focus time grows
+- Progress is saved locally in your browser
+- Responsive cosmic-inspired interface with animated visual effects
+
+<a href="https://study-focus-black.vercel.app/"><img src="https://img.shields.io/badge/OPEN%20FOCUS%20TYCOON-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Open Focus Tycoon"/></a> <a href="https://github.com/SurajKrChauhan/study_focus"><img src="https://img.shields.io/badge/VIEW%20SOURCE-334155?style=for-the-badge&logo=github&logoColor=white" alt="Focus Tycoon source code"/></a>
 
 ### 🎬 MyWatchLog — Movie & TV Tracker
 
